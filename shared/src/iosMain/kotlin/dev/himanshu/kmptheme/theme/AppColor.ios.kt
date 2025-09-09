@@ -4,7 +4,9 @@ import platform.UIKit.UIColor
 
 actual class AppColor actual constructor(private val hex: Long) :
     PlatformColor {
-    actual override fun toHex(): Long = hex
+    actual override fun toHex(): Long {
+        return hex
+    }
 
     fun toUiColor(): UIColor {
         return UIColor(
@@ -14,4 +16,5 @@ actual class AppColor actual constructor(private val hex: Long) :
             alpha = ((hex shr 24) and 0xFF).toDouble() / 255.0
         )
     }
+
 }

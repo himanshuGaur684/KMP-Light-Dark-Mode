@@ -2,7 +2,7 @@
 //  Color+Ext.swift
 //  iosApp
 //
-//  Created by Himanshu Gaur on 06/09/25.
+//  Created by Himanshu Gaur on 09/09/25.
 //
 
 import Shared
@@ -13,4 +13,5 @@ extension AppColor{
     func toColor() -> Color{
         Color(uiColor: self.toUiColor())
     }
+    
 }

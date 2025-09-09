@@ -1,6 +1,7 @@
 package dev.himanshu.kmptheme.theme
 
-object KmpThemeColor {
+object KMPTheme {
+
     fun getPalette(): MaterialThemeColorPalette {
         return if (isDarkMode()) {
             DarkMaterialColors
@@ -8,4 +9,5 @@ object KmpThemeColor {
             LightMaterialColors
         }
     }
+
 }

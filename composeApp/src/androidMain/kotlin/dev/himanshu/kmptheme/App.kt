@@ -8,8 +8,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import dev.himanshu.kmptheme.theme.KmpThemeColor
-import dev.himanshu.kmptheme.theme.LightMaterialColors
+import dev.himanshu.kmptheme.theme.KMPTheme
 import org.jetbrains.compose.ui.tooling.preview.Preview
 
 @Composable
@@ -18,9 +17,7 @@ fun App() {
     MaterialTheme {
         Column(
             modifier = Modifier
-                .background(
-                    KmpThemeColor.getPalette().primaryContainer.toColor()
-                   )
+                .background(KMPTheme.getPalette().primaryContainer.toColor())
                 .safeContentPadding()
                 .fillMaxSize(),
             horizontalAlignment = Alignment.CenterHorizontally,
