@@ -7,7 +7,6 @@ struct ContentView: View {
             Text("This is my center text")
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
-        .background(KmpThemeColor.shared.getPalette().primaryContainer.toColor())
         .padding()
     }
 }
