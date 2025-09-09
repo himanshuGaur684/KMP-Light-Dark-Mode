@@ -34,6 +34,11 @@
 			path = iosApp;
 			sourceTree = "<group>";
 		};
+		7D32A7902E70A9D00057D138 /* Fonts */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Fonts;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -50,6 +55,7 @@
 		BC612D671F21666AD5816765 = {
 			isa = PBXGroup;
 			children = (
+				7D32A7902E70A9D00057D138 /* Fonts */,
 				062947BF286F019EF0D482AC /* Configuration */,
 				5245B029EB74CD74EC309684 /* iosApp */,
 				DBF8572686B0CF754BF562DE /* Products */,
@@ -82,6 +88,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				5245B029EB74CD74EC309684 /* iosApp */,
+				7D32A7902E70A9D00057D138 /* Fonts */,
 			);
 			name = iosApp;
 			packageProductDependencies = (
